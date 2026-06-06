@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Aanya Sharma</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <!-- Navigation bar: stays pinned at the top while the user scrolls -->
+  <nav class="nav">
+
+    <!-- Brand name: identifies the site owner, links back to the home page -->
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+
+    <!-- Hamburger button: opens the mobile navigation menu -->
+    <button class="nav__toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Link group: main pages of the portfolio, aligned to the right -->
+    <ul class="nav__links" id="nav-menu">
+      <!-- "active" marks the current page so visitors know where they are -->
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link active">Contact</a></li>
+    </ul>
+
+    <!-- Theme toggle button -->
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      🌙
+    </button>
+
+  </nav>
+
+  <!-- Page header -->
+  <header class="contact__header">
+    <h1 class="contact__title">Let's build something good.</h1>
+    <p class="contact__subtitle">Project enquiries, mentorship, or just a chai-chat. I reply within 24 hours.</p>
+  </header>
+
+  <!-- Contact: info card and form side by side -->
+  <section class="contact">
+    <div class="contact__grid">
+
+      <!-- Left: contact details -->
+      <aside class="contact__card reveal">
+        <h2 class="contact__card-title">Get in touch</h2>
+        <ul class="contact__details">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:hello@aanyasharma.com" class="contact__value">hello@aanyasharma.com</a>
+          </li>
+          <li>
+            <span class="contact__label">Location</span>
+            <span class="contact__value">Bengaluru, India</span>
+          </li>
+        </ul>
+        <div class="contact__social">
+          <span class="contact__label">Social</span>
+          <ul class="contact__social-links">
+            <li><a href="https://linkedin.com" class="contact__social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼</a></li>
+            <li><a href="https://dribbble.com" class="contact__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">🎨</a></li>
+            <li><a href="https://twitter.com" class="contact__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Twitter">🐦</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Right: contact form -->
+      <div class="contact__form-wrap reveal">
+        <form id="contact-form" class="contact__form" action="javascript:void(0);" novalidate>
+          <div class="contact__field">
+            <input class="contact__input" type="text" id="full-name" name="fullName" placeholder=" " required>
+            <label class="contact__field-label" for="full-name">Full Name</label>
+          </div>
+
+          <div class="contact__field">
+            <input class="contact__input" type="email" id="email" name="email" placeholder=" " required>
+            <label class="contact__field-label" for="email">Email Address</label>
+          </div>
+
+          <div class="contact__field">
+            <label class="contact__field-label" for="subject">Subject</label>
+            <select class="contact__input contact__select" id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="Project Inquiry">Project Inquiry</option>
+              <option value="Collaboration">Collaboration</option>
+              <option value="Mentorship">Mentorship</option>
+              <option value="Speaking">Speaking</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="contact__field">
+            <textarea class="contact__input contact__textarea" id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label class="contact__field-label" for="message">Message</label>
+          </div>
+
+          <button type="submit" class="contact__submit">Send Message</button>
+        </form>
+
+        <p id="contact-success" class="contact__success" hidden>✅ Thanks Your message was sent. I'll reply within 24 hours.</p>
+        <p id="contact-error" class="contact__error" style="color: var(--danger); margin-top: 15px; text-align: center;" hidden>Something went wrong. Please try again.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer: site-wide links and copyright -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <p class="footer__brand">Aanya Sharma</p>
+        <p class="footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">Quick links</h2>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="projects.html" class="footer__link">Projects</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">Social</h2>
+        <ul class="footer__social">
+          <li><a href="https://linkedin.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼</a></li>
+          <li><a href="https://dribbble.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">🎨</a></li>
+          <li><a href="https://twitter.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Twitter">🐦</a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="footer__social-icon" aria-label="Email">✉️</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__strip">
+      <p class="footer__copy">© 2026 Aanya Sharma — Built with curiosity and <span class="heart-pulse">♥</span> Cursor.</p>
+    </div>
+  </footer>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

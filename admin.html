@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aanya Sharma | Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <!-- Navigation bar: stays pinned at the top while the user scrolls -->
+  <nav class="nav">
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+    <button class="nav__toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+    <ul class="nav__links" id="nav-menu">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+      <li><a href="admin.html" class="nav__link active">Admin</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+  </nav>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; min-height: 100vh;">
+    <header style="margin-bottom: 2rem;">
+      <h1 style="margin: 0 0 0.5rem; font-size: 3rem; color: var(--text);">Inbox</h1>
+      <p style="margin: 0; color: var(--text-muted); font-size: 1.125rem;">All contact-form messages, newest first.</p>
+    </header>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);">
+      <div id="admin-counter" style="font-weight: 500; color: var(--text); font-size: 1.1rem;">📬 Loading messages...</div>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text); font-weight: 500;">
+        <input type="checkbox" id="unread-only-toggle" style="accent-color: var(--primary); width: 1.25rem; height: 1.25rem; cursor: pointer;">
+        Unread only
+      </label>
+    </div>
+
+    <div id="admin-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
+      <!-- Messages injected here -->
+    </div>
+  </main>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Aanya | Aanya Sharma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation bar: stays pinned at the top while the user scrolls -->
+  <nav class="nav">
+
+    <!-- Brand name: identifies the site owner, links back to the home page -->
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+
+    <!-- Hamburger button: opens the mobile navigation menu -->
+    <button class="nav__toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Link group: main pages of the portfolio, aligned to the right -->
+    <ul class="nav__links" id="nav-menu">
+      <!-- "active" marks the current page so visitors know where they are -->
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link active">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+
+    <!-- Theme toggle button -->
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      🌙
+    </button>
+
+  </nav>
+
+  <!-- Page header -->
+  <header class="about__header">
+    <h1 class="about__title">About Aanya</h1>
+    <p class="about__subtitle">Designer. Researcher. Coffee-driven optimist.</p>
+  </header>
+
+  <!-- Stats strip: animated counters -->
+  <section class="about__stats reveal">
+    <div class="about__stats-item">
+      <span class="about__stat-number" data-target="5">0</span>
+      <span class="about__stat-label">years experience</span>
+    </div>
+    <span class="about__stats-divider">·</span>
+    <div class="about__stats-item">
+      <span class="about__stat-number" data-target="30">0</span>
+      <span class="about__stat-label">shipped projects</span>
+    </div>
+    <span class="about__stats-divider">·</span>
+    <div class="about__stats-item">
+      <span class="about__stat-number" data-target="12">0</span>
+      <span class="about__stat-label">awards</span>
+    </div>
+  </section>
+
+  <!-- Bio: photo and story side by side -->
+  <section class="about__bio">
+    <div class="about__bio-grid">
+      <img
+        class="about__photo"
+        src="https://placehold.co/400x400/4f46e5/ffffff?text=Aanya"
+        alt="Portrait of Aanya Sharma"
+        width="400"
+        height="400"
+      >
+      <div class="about__bio-text">
+        <p>I design products at the intersection of business goals and human emotion. My happiest projects are the ones where a measurable metric (conversion, retention, time-on-task) moves and users send unsolicited thank-you messages.</p>
+        <p>Before design, I trained as a psychology major — which still shows up in how I run research. I believe the best interviews feel like good conversations, not interrogations.</p>
+        <p>When I'm not in Figma, you'll find me sketching in cafés, running ultra-marathons very slowly, or trying (and failing) to keep my plants alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career timeline -->
+  <section class="about__timeline">
+    <h2 class="about__timeline-heading">Career Timeline</h2>
+    <ol class="about__timeline-list">
+
+      <li class="about__timeline-item reveal">
+        <span class="about__timeline-year">2024</span>
+        <div class="about__timeline-content">
+          <p class="about__timeline-role">Senior UX Designer, Razorpay</p>
+          <p class="about__timeline-desc">Leading checkout redesign for 8M users.</p>
+        </div>
+      </li>
+
+      <li class="about__timeline-item reveal">
+        <span class="about__timeline-year">2022</span>
+        <div class="about__timeline-content">
+          <p class="about__timeline-role">UX Designer, Byju's</p>
+          <p class="about__timeline-desc">Owned learner onboarding for the K-12 app.</p>
+        </div>
+      </li>
+
+      <li class="about__timeline-item reveal">
+        <span class="about__timeline-year">2021</span>
+        <div class="about__timeline-content">
+          <p class="about__timeline-role">Product Designer, Practo</p>
+          <p class="about__timeline-desc">Designed doctor-patient chat MVP.</p>
+        </div>
+      </li>
+
+      <li class="about__timeline-item reveal">
+        <span class="about__timeline-year">2020</span>
+        <div class="about__timeline-content">
+          <p class="about__timeline-role">Design Intern, Zomato</p>
+          <p class="about__timeline-desc">Reshaped restaurant onboarding flow.</p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <!-- Footer: site-wide links and copyright -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <p class="footer__brand">Aanya Sharma</p>
+        <p class="footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">Quick links</h2>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="projects.html" class="footer__link">Projects</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">Social</h2>
+        <ul class="footer__social">
+          <li><a href="https://linkedin.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼</a></li>
+          <li><a href="https://dribbble.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">🎨</a></li>
+          <li><a href="https://twitter.com" class="footer__social-icon" target="_blank" rel="noopener noreferrer" aria-label="Twitter">🐦</a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="footer__social-icon" aria-label="Email">✉️</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__strip">
+      <p class="footer__copy">© 2026 Aanya Sharma — Built with curiosity and <span class="heart-pulse">♥</span> Cursor.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
